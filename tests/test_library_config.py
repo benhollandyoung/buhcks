@@ -47,7 +47,7 @@ def test_parse_path_input_expands_home():
 
 def test_config_defaults_when_file_missing(tmp_path):
     s = config.load(tmp_path / "missing.toml")
-    assert (s.host, s.port, s.user, s.kindle_folder) == ("100.65.206.55", 2222, "root", "/mnt/us/books")
+    assert (s.host, s.port, s.user, s.kindle_folder) == ("192.0.2.10", 2222, "root", "/mnt/us/books")
     assert s.preferred_format == "compatible epub"
 
 
@@ -70,5 +70,5 @@ def test_overrides_apply_for_one_run_only():
     o = Overrides(host="10.0.0.2", port=2300, dest="/mnt/us/other")
     applied = o.apply(base)
     assert (applied.host, applied.port, applied.kindle_folder) == ("10.0.0.2", 2300, "/mnt/us/other")
-    assert base.host == "100.65.206.55"  # the base settings are untouched
+    assert base.host == "192.0.2.10"  # the base settings are untouched
     assert o.overridden_keys == {"host", "port", "kindle_folder"}

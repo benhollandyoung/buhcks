@@ -70,7 +70,7 @@ Settings live in `~/.config/buhcks/config.toml`. They can be edited in the setti
 screen (`c`), which also has **Test connection**.
 
 ```toml
-host = "100.65.206.55"
+host = "192.0.2.10"  # your Kindle's address
 port = 2222
 user = "root"
 kindle_folder = "/mnt/us/books"

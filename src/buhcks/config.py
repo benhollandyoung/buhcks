@@ -13,7 +13,7 @@ PREFERRED_FORMATS = ("compatible epub", "advanced epub")
 
 @dataclass(frozen=True)
 class Settings:
-    host: str = "100.65.206.55"
+    host: str = "192.0.2.10"
     port: int = 2222
     user: str = "root"
     kindle_folder: str = "/mnt/us/books"
