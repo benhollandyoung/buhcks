@@ -1,5 +1,7 @@
 # buhcks
 
+*Pronounced "books".*
+
 Find free, legally downloadable ebooks and send them to a Kindle running
 [KOReader](https://koreader.rocks/). A full-screen terminal app, with a
 command-line mode for quick grabs.
